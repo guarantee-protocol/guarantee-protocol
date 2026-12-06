@@ -2,7 +2,7 @@
 
 Guarantee Protocol is an on-chain settlement protocol for peer-to-peer agreements. Participants agree to terms off-chain, commit to those terms on-chain, and let a smart contract enforce the settlement routes encoded in the agreement.
 
-> **Current status: experimental test MVP. The current Solidity implementation is unaudited. No production deployment or public testnet acceptance is confirmed here. Do not treat this documentation as approval to use real funds.**
+> **Current status: experimental, unaudited MVP. Policy v4 contracts are deployed on nine EVM mainnets, but deployment is not an independent security audit or acceptance for real-funds use. Public testnet acceptance is not documented here.**
 
 ## What this repository documents
 
@@ -36,7 +36,7 @@ Policy v4 is a single-agreement Solidity implementation for six-decimal ERC-20 t
 
 The current implementation does **not** provide arbitration, dispute resolution, multiple funded milestones within one agreement, identity verification, document storage, or a durable off-chain indexer. A submitted delivery can be settled to the provider after the review period if the client does not act.
 
-The website's network configuration and deployment scripts are not evidence that contracts have been deployed or accepted on those networks. Treat network availability and production readiness as unconfirmed until independently verified.
+Policy v4 contracts have been deployed on nine EVM mainnets. Their deployment receipts, contract code and policy parameters were checked against the configured addresses on 2026-12-06. See the [mainnet deployment record](docs/deployments.md) for networks, addresses and transaction hashes. This verification does not establish operational readiness, an independent audit or user safety.
 
 ## Repository status
 

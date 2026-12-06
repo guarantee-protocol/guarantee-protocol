@@ -65,4 +65,4 @@ The token, fee rate, and fee recipient are immutable for each deployed contract.
 
 The repository includes Foundry tests for authorization, deadlines, fee boundaries, settlement paths, withdrawals, deployment guards, fuzzed cases, and selected solvency invariants. Test tokens are valueless mocks.
 
-The presence of test or production deployment scripts, network configuration, or token-address registries does not establish that a contract has been deployed, verified, accepted by real wallets, or audited on any public network. Verify those facts independently before use.
+Policy v4 contracts are deployed on nine EVM mainnets. The [deployment record](deployments.md) lists the addresses and deployment transaction hashes; receipts, contract code and policy parameters were checked against the configured addresses on 2026-12-06. Deployment and these checks do not establish an independent audit, production acceptance by real users, or safety for real funds. Verify the current on-chain state before relying on a contract.
